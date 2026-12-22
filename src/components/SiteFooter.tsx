@@ -24,7 +24,7 @@ export function SiteFooter() {
         </div>
         <div className="flex flex-col gap-2 text-sm text-[#4b5563] md:items-end">
           <div>
-            Driver support{" "}
+            Customer service support{" "}
             <a className="mono text-[#1f2937] hover:underline" href={`tel:${SUPPORT_PHONE_TEL}`}>
               {SUPPORT_PHONE}
             </a>
@@ -42,7 +42,7 @@ export function SiteFooter() {
             Enroll Your Property
           </Link>
           <Link href="/#lookup" className="hover:underline">
-            Driver Lookup
+            Boot Lookup
           </Link>
           <Link href="/my-account" className="hover:underline">
             My Account

@@ -11,7 +11,7 @@ type Driver = { name: string } | null;
 const NAV = [
   { href: "/commercial", label: "Commercial" },
   { href: "/residential", label: "Residential" },
-  { href: "/#lookup", label: "Driver Lookup" },
+  { href: "/#lookup", label: "Boot Lookup" },
   { href: "/property-login", label: "Property Login" },
 ] as const;
 
@@ -80,11 +80,9 @@ export function SiteHeader() {
               Property Portal
             </Link>
           ) : null}
-          {driver ? (
-            <Link href="/my-account" className="text-sm font-semibold text-[#6b5200]">
-              My Account
-            </Link>
-          ) : null}
+          <Link href={driver ? "/my-account" : "/release-account"} className="text-sm font-semibold text-[#6b5200]">
+            My Account
+          </Link>
           {signedIn ? (
             <button type="button" className="text-sm font-semibold text-muted" onClick={signOut}>
               Sign out
@@ -131,15 +129,13 @@ export function SiteHeader() {
                     Property Portal
                   </Link>
                 ) : null}
-                {driver ? (
-                  <Link href="/my-account" className="rounded-xl px-3 py-2 text-sm font-semibold text-[#6b5200]" onClick={() => setOpen(false)}>
-                    My Account
-                  </Link>
-                ) : (
-                  <Link href="/release-account" className="rounded-xl px-3 py-2 text-sm font-semibold text-[#1f2937] hover:bg-[#f4f5f7]" onClick={() => setOpen(false)}>
-                    Driver Account
-                  </Link>
-                )}
+                <Link
+                  href={driver ? "/my-account" : "/release-account"}
+                  className="rounded-xl px-3 py-2 text-sm font-semibold text-[#1f2937] hover:bg-[#f4f5f7]"
+                  onClick={() => setOpen(false)}
+                >
+                  My Account
+                </Link>
                 {signedIn ? (
                   <button type="button" className="rounded-xl px-3 py-2 text-left text-sm text-muted" onClick={signOut}>
                     Sign out {account?.name ?? driver?.name}

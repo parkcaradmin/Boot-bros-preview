@@ -1,12 +1,10 @@
 import Link from "next/link";
-import { BrandLogo } from "@/components/BrandLogo";
 import { LookupForm } from "@/components/LookupForm";
 import { PRICING_LINE } from "@/lib/company";
 import { SUPPORT_EMAIL, SUPPORT_PHONE, SUPPORT_PHONE_TEL } from "@/lib/constants";
 
 const METRICS = [
   { value: "Licensed", label: "Broward County Compliant" },
-  { value: "60-Min", label: "Broward Release SLA" },
   { value: "24/7", label: "Online & On-Site Release" },
   { value: "15-Day", label: "In-Account Dispute Process" },
 ] as const;
@@ -64,8 +62,8 @@ const ADVANTAGES = [
 export default function HomePage() {
   return (
     <div>
-      <section className="shell grid items-center gap-10 py-12 lg:grid-cols-[1.15fr_0.85fr]">
-        <div>
+      <section className="shell py-10">
+        <div className="max-w-3xl">
           <p className="eyebrow">BROWARD COUNTY · LICENSED VEHICLE IMMOBILIZATION</p>
           <div className="yellow-rule mt-4 w-16" />
           <h1 className="display mt-5 text-4xl font-extrabold leading-tight sm:text-5xl">
@@ -81,13 +79,10 @@ export default function HomePage() {
             </Link>
           </div>
         </div>
-        <div className="flex justify-center lg:justify-end">
-          <BrandLogo variant="stacked-full" priority className="hero-logo" />
-        </div>
       </section>
 
       <section className="band">
-        <div className="shell grid gap-6 py-8 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="shell grid gap-6 py-8 sm:grid-cols-3">
           {METRICS.map((metric) => (
             <div key={metric.label}>
               <p className="display text-3xl font-extrabold">{metric.value}</p>
@@ -100,7 +95,7 @@ export default function HomePage() {
       <section id="lookup" className="shell py-12">
         <div className="grid gap-6 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
-            <p className="eyebrow">Driver lookup</p>
+            <p className="eyebrow">License plate lookup</p>
             <h2 className="display mt-3 text-3xl font-extrabold">Look up a boot and pay to release it</h2>
             <p className="mt-3 text-muted">
               Enter a license plate or boot reference. Lookup stays open without a driver sign-in. Online card payment

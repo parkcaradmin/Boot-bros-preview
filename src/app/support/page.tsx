@@ -12,7 +12,7 @@ export default function SupportPage() {
       <div className="mb-6 flex items-center gap-4">
         <BrandLogo size={96} />
         <div>
-          <p className="text-xs font-bold uppercase tracking-[0.18em] text-yellow">Driver support</p>
+          <p className="text-xs font-bold uppercase tracking-[0.18em] text-yellow">Customer service support</p>
           <h1 className="display text-3xl font-extrabold">SMS and phone help</h1>
         </div>
       </div>

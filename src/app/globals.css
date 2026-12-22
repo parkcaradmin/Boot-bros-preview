@@ -170,10 +170,6 @@ button {
   width: 236px;
 }
 
-.hero-logo {
-  width: min(100%, 360px);
-}
-
 .footer-logo {
   width: min(100%, 280px);
 }
