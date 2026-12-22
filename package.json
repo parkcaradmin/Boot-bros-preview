@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "BOOTBROS_DEV_SEED=1 next dev --port 3000",
     "build": "next build && node scripts/migrate.mjs",
-    "start": "NODE_OPTIONS=--max-old-space-size=96 next start",
+    "start": "NODE_OPTIONS=--max-old-space-size=80 next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "vitest run"
